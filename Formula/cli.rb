@@ -1,9 +1,9 @@
 class Cli < Formula
   desc "Deterministic Android control for agents"
   homepage "https://androperator.com"
-  url "https://registry.npmjs.org/@androperator/cli/-/cli-1.3.2.tgz"
-  version "1.3.2"
-  sha256 "6a3e5f2f3d3cde14f4a0b0a71b1eda25aec70d15c20a525bdd9c7f2c9dd95949"
+  url "https://registry.npmjs.org/@androperator/cli/-/cli-1.4.0.tgz"
+  version "1.4.0"
+  sha256 "99ad011e2290e8af4a4b9867341a418e740bc89d1e45102abdb995a71c33413d"
   license "Apache-2.0"
 
   depends_on "node"
@@ -18,7 +18,7 @@ class Cli < Formula
   end
 
   test do
-    assert_match "1.3.2", shell_output("#{bin}/androperator --version")
+    assert_match "1.4.0", shell_output("#{bin}/androperator --version")
     assert_match "Androperator", shell_output("#{bin}/androperator --help")
   end
 end
