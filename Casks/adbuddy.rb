@@ -1,6 +1,6 @@
 cask "adbuddy" do
-  version "1.0.3"
-  sha256 "dc0b3f3ebf6a59f9f046fb5e0b33b485131ca23259b42669086500c59d83f3f5"
+  version "1.0.5"
+  sha256 "82f8006cf48cf1444c4784374241eb8768d9ac43cb2f10a1be95039e573dda1c"
 
   url "https://github.com/androperator/ADBuddy/releases/download/v#{version}/ADBuddy-macos-universal-#{version}.zip"
   name "ADBuddy"
